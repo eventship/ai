@@ -56,4 +56,4 @@ On first use, Gemini CLI will automatically open a browser window for you to sig
 
 ## License
 
-Proprietary — Eventship, Inc.
+MIT
