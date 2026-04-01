@@ -1,0 +1,10 @@
+{
+  "name": "eventship",
+  "version": "1.0.0",
+  "description": "Create and manage events on Eventship — a platform for in-person communities. Search events, manage attendees, ticket types, and registration questions.",
+  "mcpServers": {
+    "eventship": {
+      "url": "https://mcp.eventship.com/mcp"
+    }
+  }
+}
